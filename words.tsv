@@ -1,3 +1,108 @@
+To be (permanent)	Ser	verbs_common	df8d1757af07
+To be (state or location)	Estar	verbs_common	e856a48580e3
+To have	Tener	verbs_common	31e90ebe7f99
+To go	Ir	verbs_common	2624e83df266
+To make	Hacer	verbs_common	d6649a96d2e8
+To be able to	Poder	verbs_common	96984e4e6002
+To want	Querer	verbs_common	2200742d547d
+To say	Decir	verbs_common	4901aac3b6d5
+To see	Ver	verbs_common	b7fade9287c4
+To come	Venir	verbs_common	483fd1c27570
+To know (a fact)	Saber	verbs_common	7bb56e2a553f
+To know (a person or place)	Conocer	verbs_common	ac20439f56d4
+To put	Poner	verbs_common	abd13188de93
+To leave	Salir	verbs_common	e35602284294
+To bring	Traer	verbs_common	48629c60d55a
+To hear	Oír	verbs_common	d2a584e4736e
+To smell	Oler	verbs_common	2b910960bac0
+To fall	Caer	verbs_common	cb1186c3d467
+To follow	Seguir	verbs_common	45c672f08da7
+To continue	Seguir	verbs_common	5f2a49d9bd9b
+To have to	Deber	verbs_common	5fa14774b4ed
+To need	Necesitar	verbs_common	1471310fd146
+To think	Pensar	verbs_common	3f11bef18357
+To prefer	Preferir	verbs_common	d84e6a2610bc
+To remember	Recordar	verbs_common	55e268100ec
+To find	Encontrar	verbs_common	b7d1e7701876
+To return	Volver	verbs_common	2b6d4a15db49
+To ask for	Pedir	verbs_common	bd9470cf038f
+To repeat	Repetir	verbs_common	f671b97b5ea3
+To choose	Elegir	verbs_common	90f231620b76
+To feel	Sentir	verbs_common	d948c17583a4
+To try	Probar	verbs_common	77f7715ef514
+To cost	Costar	verbs_common	74b269213be5
+To lose	Perder	verbs_common	9889eb0eda83
+To show	Mostrar	verbs_common	c5c87f9ec0d5
+To smile	Sonreír	verbs_common	1062687f9757
+To speak	Hablar	verbs_common	90b21b3315ac
+To take	Tomar	verbs_common	486e3e3977e2
+To look	Mirar	verbs_common	1e27f88ad39f
+To look for	Buscar	verbs_common	4e74c130cb0e
+To call	Llamar	verbs_common	d666ae1f921e
+To like (be pleasing)	Gustar	verbs_common	45ef527757bb
+To love (like a lot)	Encantar	verbs_common	1dd2a9e3e181
+To wear	Llevar	verbs_common	dc4a134e12d5
+To study	Estudiar	verbs_common	8f2a610a782a
+To use	Usar	verbs_common	c937d442a8bc
+To help	Ayudar	verbs_common	c810671aeb58
+To pay	Pagar	verbs_common	32b7b3adfbe9
+To send	Enviar	verbs_common	8c037a066bda
+To receive	Recibir	verbs_common	c80b017d46a6
+To decide	Decidir	verbs_common	a97c28ca4c54
+To believe	Creer	verbs_common	2f92a2a50f69
+To walk	Caminar	verbs_common	3377e91f4e1b
+To travel	Viajar	verbs_common	bb37fc39aa09
+To cook	Cocinar	verbs_common	a8d97df1ddfa
+To clean	Limpiar	verbs_common	23c16002c43d
+To wash	Lavar	verbs_common	1d17a0b57e32
+To rest	Descansar	verbs_common	b2f91585206d
+To change	Cambiar	verbs_common	7ebe6bb659c4
+To win	Ganar	verbs_common	48e39e151618
+To arrive	Llegar	verbs_common	a1e40275f6b9
+To stay	Quedarse	verbs_common	82a2602a1ff2
+To get up	Levantarse	verbs_common	796d4b76f89b
+To fit	Caber	verbs_common	d958ce963248
+To drive	Conducir	verbs_common	f02ba958241c
+To build	Construir	verbs_common	9c9e72893e92
+To wake up	Despertarse	verbs_common	54cbfe120d70
+To go to bed	Acostarse	verbs_common	13893fb6ec80
+To get dressed	Vestirse	verbs_common	ac15b002d546
+Content	Contento	emotions_states	60208245ce09
+Happy	Feliz	emotions_states	f191a344b1ec
+Sad	Triste	emotions_states	5f6dd3da5baa
+Angry	Enfadado	emotions_states	f236bd8e976
+Tired	Cansado	emotions_states	1b446e2d8de2
+Hunger	El hambre	emotions_states	a10c42b31b09
+Thirst	La sed	emotions_states	848c0e8a0db7
+Fear	El miedo	emotions_states	de21c6de0869
+Worried	Preocupado	emotions_states	cebc2c8125cb
+Surprised	Sorprendido	emotions_states	827e6d102873
+Proud	Orgulloso	emotions_states	e6ebb88ccd3e
+Jealous	Celoso	emotions_states	510f8c1e1453
+Ashamed	Avergonzado	emotions_states	36163dc0e9d8
+Excited	Emocionado	emotions_states	375f52a6d627
+Scared	Asustado	emotions_states	d9e00796bfb5
+Lonely	Solitario	emotions_states	41a962746780
+City	La ciudad	city_places	f4f3d0719a7e
+Town	El pueblo	city_places	6dc891c076bf
+Street	La calle	city_places	950c81bf1ca0
+Square	La plaza	city_places	4c16d5d27c03
+Shop	La tienda	city_places	ef457336f861
+Supermarket	El supermercado	city_places	dc27449b3c36
+Market	El mercado	city_places	290db3b1cc8d
+Bakery	La panadería	city_places	b6919599a4ec
+Pharmacy	La farmacia	city_places	be67b8e0296d
+Bank	El banco	city_places	c2712c9159b7
+Post office	Correos	city_places	3771730a3266
+School	La escuela	city_places	d6dc3ea858b6
+Hospital	El hospital	city_places	791f8166867e
+Church	La iglesia	city_places	d30e262d3d3c
+Park	El parque	city_places	c2403fb4c2ef
+Library	La biblioteca	city_places	75512432a5ff
+Museum	El museo	city_places	626e2a0c1d58
+Cinema	El cine	city_places	d26d11ccd3c0
+Train station	La estación de tren	city_places	74e0e2532085
+Airport	El aeropuerto	city_places	d94497233f74
 To the right of	A la derecha de		f68294b7ca53
 To the left of	A la izquierda de		5841db02a594
 April	Abril	months	77f687ff1d6a

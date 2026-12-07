@@ -2,6 +2,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 import hashlib
 import random
+import re
 
 """
 Workflow
@@ -32,6 +33,12 @@ class Card:
     def spanish(self):
         return self.text.split("<br>")[1]
 
+    def rehash_audio(self):
+        """Recompute audio from the lowercase Spanish text with clozes removed."""
+        spanish = re.sub(r'\{\{c\d+::(.*?)(?:::.*?)?\}\}', r'\1', self.spanish()).lower()
+        digest = hashlib.sha256(spanish.encode("utf-8")).hexdigest()[:16]
+        self.audio = f'[sound:spanish_{digest}.mp3]'
+
     @property
     def ids(self) -> list[str]:
         tags = self.tags.split(' ')
@@ -46,8 +53,26 @@ class Card:
 
     @staticmethod
     def from_str(txt :str):
-        id, text, audio, tags = txt.split('\t')
-        return Card(id = id, text = text, audio = audio, tags = tags)
+        split = txt.strip().split('\t')
+        if len(split) == 3:
+            text, audio, tags = split
+            return Card(id = '', text = text, audio = audio, tags = tags)
+        else:
+            id, text, audio, tags = split
+            return Card(id = id, text = text, audio = audio, tags = tags)
+
+
+    @staticmethod
+    def from_generated(txt :str):
+        text, tags, ids = txt.split('\t')
+        tags_new = tags.strip().split(' ')
+        for id in ids.split(' '):
+            tags_new.append(f'meta::id::{id}')
+
+        card = Card(id='', text=text, audio='', tags=' '.join(tags_new))
+        card.rehash_audio()
+        return card
+
 
 
 @dataclass
@@ -86,7 +111,7 @@ class Translation:
         return self.spanish + '\t' + self.english
 
 
-def translations_from_human(filename) -> list[Translation]:
+def load_translations_from_human(filename) -> list[Translation]:
     lines = open(filename).read().splitlines()
 
     translations = []
@@ -106,7 +131,7 @@ def translations_from_human(filename) -> list[Translation]:
     return translations
 
 
-def translations_from_machine(filename) -> list[Translation]:
+def load_translations(filename) -> list[Translation]:
     lines = open(filename).read().splitlines()
 
     translations = []
@@ -119,6 +144,26 @@ def translations_from_machine(filename) -> list[Translation]:
         translations.append(translation)
 
     return translations
+
+def get_lines(filename):
+    lines = open(filename).read().splitlines()
+
+    all_lines = []
+    for line in lines:
+        stripped = line.strip()
+        if stripped == '':
+            continue
+        all_lines.append(line)
+    return all_lines
+
+def load_cards_from_generated(filename) -> list[Card]:
+    cards = []
+    for line in get_lines(filename):
+        cards.append(Card.from_generated(line))
+    return cards
+
+
+
 
 def load_cards(filename) -> list[Card]:
     lines = open(filename).read().splitlines()
@@ -133,22 +178,16 @@ def load_cards(filename) -> list[Card]:
 
     return cards
 
-# def from_old_translations(filename) -> list[Translation]:
-#     lines = open(filename).read().splitlines()
-#     tranlations = []
-#     for line in lines:
-#         stripped = line.strip()
-#         if stripped == '':
-#             continue
-#
-#         spanish, english, tag = line.split('\t')
-#         tranlations.append(Translation(spanish=spanish, english=english, tag=tag))
-#     return tranlations
-
 def save_translations(filename, translations :list[Translation]):
     with open(filename, 'w') as f:
         for t in translations:
             f.write(str(t) + '\n')
+
+def save_cards(filename, cards :list[Card]):
+    with open(filename, 'w') as f:
+        for t in cards:
+            f.write(str(t) + '\n')
+
 
 def print_missing(cards: list[Card], translations :list[Translation]):
     ids_to_cards = defaultdict(list)
@@ -185,13 +224,33 @@ def print_cloze_count_mismatch(cards :list[Card]):
         if clozes != ids:
             print(f"Card has wrong cloze number: {card}")
 
+def print_all_sentences_and_words(cards :list[Card], translations :list[Translation]):
+    ids_to_translations :dict[str, Translation] = {}
+    for t in translations:
+        ids_to_translations[t.translation_id] = t
+
+    for card in cards:
+        print(card.text)
+        for id in card.ids:
+            if not id in ids_to_translations:   
+                continue
+            t = ids_to_translations[id]
+            print(f'    {t.english} - {t.spanish}    {t.translation_id}')
+
 if __name__ == '__main__':
-    translations = translations_from_machine('words.tsv')
+    pass
     cards = load_cards('cards.tsv')
-    print_missing(cards, translations)
-    print_cloze_count_mismatch(cards)
+    print(cards)
+    # translations = translations_from_machine('words.tsv')
+    #
+    # cards = load_cards('cards.tsv')
+    # print_missing(cards, translations)
+# cards 
 
 
+
+
+    
 
 
 
