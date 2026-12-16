@@ -1,8 +1,15 @@
 from collections import defaultdict
 from dataclasses import dataclass, field
 import hashlib
+import os
 import random
 import re
+
+from elevenlabs.client import ElevenLabs
+
+elevenlabs_client = ElevenLabs(api_key=os.environ.get("ELEVENLABS_API_KEY"))
+ELEVENLABS_VOICE_ID = "hFeIFfaOsIqH1YpJJFS0"
+ELEVENLABS_MODEL_ID = "eleven_multilingual_v2"
 
 """
 Workflow
@@ -33,9 +40,34 @@ class Card:
     def spanish(self):
         return self.text.split("<br>")[1]
 
+    def spanish_without_clozes(self) -> str:
+        return re.sub(r'\{\{c\d+::(.*?)(?:::.*?)?\}\}', r'\1', self.spanish())
+
+    def generate_audio(self, dirname :str):
+        """Generate an mp3 in `dirname` from the Spanish sentence with clozes removed.
+
+        The filename is taken from the card's `audio` field ([sound:<filename>]).
+        """
+        match = re.fullmatch(r'\[sound:(.+)\]', self.audio.strip())
+        if not match:
+            raise ValueError(f"Card has no valid audio field: {self.audio!r}")
+        path = os.path.join(dirname, match.group(1))
+        if os.path.exists(path):
+            return
+
+        audio = elevenlabs_client.text_to_speech.convert(
+            text=self.spanish_without_clozes(),
+            voice_id=ELEVENLABS_VOICE_ID,
+            model_id=ELEVENLABS_MODEL_ID,
+            output_format="mp3_44100_128",
+        )
+        with open(path, 'wb') as f:
+            for chunk in audio:
+                f.write(chunk)
+
     def rehash_audio(self):
         """Recompute audio from the lowercase Spanish text with clozes removed."""
-        spanish = re.sub(r'\{\{c\d+::(.*?)(?:::.*?)?\}\}', r'\1', self.spanish()).lower()
+        spanish = self.spanish_without_clozes().lower()
         digest = hashlib.sha256(spanish.encode("utf-8")).hexdigest()[:16]
         self.audio = f'[sound:spanish_{digest}.mp3]'
 
@@ -240,12 +272,9 @@ def print_all_sentences_and_words(cards :list[Card], translations :list[Translat
 if __name__ == '__main__':
     pass
     cards = load_cards('cards.tsv')
-    print(cards)
-    # translations = translations_from_machine('words.tsv')
-    #
-    # cards = load_cards('cards.tsv')
-    # print_missing(cards, translations)
-# cards 
+    for card in cards:
+        print(f'generating audio: {card.audio}')
+        card.generate_audio('audio_max/')
 
 
 
