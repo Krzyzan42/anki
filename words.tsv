@@ -466,3 +466,128 @@ To live	Vivir		6f274ae32766
 Your (plural, informal)	Vuestro	possessive	a262df9c21e4
 Yours (plural, informal)	Vuestro	possessive	db95803e29a4
 And so	Y así		9715d14c39bd
+Body	El cuerpo	body_parts	770a226b2a3a
+Head	La cabeza	body_parts	b0aba040095
+Face	La cara	body_parts	4b5b451c6167
+Forehead	La frente	body_parts	c45f19962e03
+Eyebrow	La ceja	body_parts	59c3e333a052
+Nose	La nariz	body_parts	838807ea2849
+Mouth	La boca	body_parts	c29b202977d8
+Lip	El labio	body_parts	f99a8cf7a3df
+Tooth	El diente	body_parts	4a5bc07b0261
+Tongue	La lengua	body_parts	cd7d79b67353
+Ear	La oreja	body_parts	5e26450a76bc
+Beard	La barba	body_parts	c0ed33a32aab
+Moustache	El bigote	body_parts	df6f6b7bfbee
+Neck	El cuello	body_parts	4b9b25752db3
+Shoulder	El hombro	body_parts	ba0c434333e5
+Arm	El brazo	body_parts	2fd73b4b23dc
+Elbow	El codo	body_parts	a87441c9d765
+Wrist	La muñeca	body_parts	df7a9bb3b6a
+Hand	La mano	body_parts	c4d38830083e
+Finger	El dedo	body_parts	93c16c3010a8
+Nail	La uña	body_parts	e0744871e650
+Chest	El pecho	body_parts	88dd218582aa
+Back	La espalda	body_parts	204e32262c46
+Stomach	El estómago	body_parts	e018d0ece549
+Belly	La tripa	body_parts	3c30fe3f7e86
+Leg	La pierna	body_parts	1da1ab99dcad
+Knee	La rodilla	body_parts	18730f0ca089
+Ankle	El tobillo	body_parts	20b30e9920c7
+Foot	El pie	body_parts	7de830a2b1b7
+Heart	El corazón	body_parts	60926cf20a1a
+Brain	El cerebro	body_parts	a447db76c1da
+Skin	La piel	body_parts	f23b2652e68c
+Bone	El hueso	body_parts	e83c68e5fc03
+Blood	La sangre	body_parts	57ab57558f14
+Doctor	El médico	professions	b38af9fcb22
+Nurse	El enfermero	professions	fed501e386aa
+Dentist	El dentista	professions	6c45065f7a5f
+Pharmacist	El farmacéutico	professions	7d9405415194
+Waiter	El camarero	professions	ad1a01b73af
+Cook	El cocinero	professions	da285b64210f
+Baker	El panadero	professions	ec0b6536ddc3
+Shop assistant	El dependiente	professions	dd51044f9a18
+Hairdresser	El peluquero	professions	561388af7cab
+Lawyer	El abogado	professions	894b75295cd7
+Engineer	El ingeniero	professions	cde1783b27cb
+Architect	El arquitecto	professions	4200ea3ac9f4
+Programmer	El programador	professions	e4d4127e0127
+Journalist	El periodista	professions	22a84bb71370
+Writer	El escritor	professions	e9a1a5a45bc4
+Singer	El cantante	professions	7d2eacbe5061
+Actor	El actor	professions	c2678568f154
+Police officer	El policía	professions	6be3ec8a366e
+Firefighter	El bombero	professions	85c23bd4fbe1
+Driver	El conductor	professions	58ff0514e4e4
+Taxi driver	El taxista	professions	c9898e64bbab
+Mechanic	El mecánico	professions	f0fdd310a667
+Plumber	El fontanero	professions	7763b215c971
+Electrician	El electricista	professions	6ff8828d532c
+Farmer	El agricultor	professions	97bea31c0867
+Postman	El cartero	professions	f0ac1d162a8
+Secretary	El secretario	professions	921c1b95c710
+Student	El estudiante	professions	c2a444ae72b5
+Boss	El jefe	professions	4cbed1bbdcd6
+Colleague	El compañero de trabajo	professions	423e5873cb7e
+Always	Siempre	frequency	207f1de09dbe
+Usually	Normalmente	frequency	18df84f626b0
+Often	A menudo	frequency	b77e81d53f89
+Sometimes	A veces	frequency	b41c94b19e2c
+From time to time	De vez en cuando	frequency	ee254e06c6bd
+Never	Nunca	frequency	b546e85e1a4c
+Again	Otra vez	frequency	5cc68de81193
+Every day	Todos los días	frequency	5fd6d15d429
+Every week	Cada semana	frequency	369d70232174
+Once a week	Una vez a la semana	frequency	79cca2e216c9
+Twice a month	Dos veces al mes	frequency	4d0cdabe7788
+To sell	Vender	verbs_common	df3bae1494c6
+To teach	Enseñar	verbs_common	88a467bd2e76
+To explain	Explicar	verbs_common	dc7fac353395
+To answer	Contestar	verbs_common	ecc3db6d005
+To forget	Olvidar	verbs_common	935d3423bf51
+To prepare	Preparar	verbs_common	fde884239534
+To visit	Visitar	verbs_common	cfca8a646d61
+To invite	Invitar	verbs_common	32c7a3cc7657
+To sing	Cantar	verbs_common	b3bf7c6e4e30
+To touch	Tocar	verbs_common	46260188c16b
+To play (an instrument)	Tocar	verbs_common	d5f2296e48e3
+To laugh	Reír	verbs_common	df234fc89373
+To cry	Llorar	verbs_common	c346e0f61539
+To shout	Gritar	verbs_common	c967017be5a6
+To dream	Soñar	verbs_common	f91f3912f19e
+To hate	Odiar	verbs_common	acde769b9db
+To matter	Importar	verbs_common	62d554ecfabd
+To hurt	Doler	verbs_common	87807ae4f35d
+To be born	Nacer	verbs_common	5f0f035cbbc4
+To die	Morir	verbs_common	4b8bd215852
+To sit down	Sentarse	verbs_common	d85aaee73328
+To go up	Subir	verbs_common	3d14d6110135
+To go down	Bajar	verbs_common	e13061ee9f2b
+To cross	Cruzar	verbs_common	d0bcfab12ebd
+To turn	Girar	verbs_common	431ae8a88391
+To catch	Coger	verbs_common	4e4d30d4a093
+To throw	Tirar	verbs_common	54063db32a7c
+To push	Empujar	verbs_common	77936c8f7bd0
+To take out	Sacar	verbs_common	8cfcd266bdce
+To move	Mover	verbs_common	b2d88ec0ea0d
+To jump	Saltar	verbs_common	a35992028df7
+To cut	Cortar	verbs_common	69f4cc07768f
+To hug	Abrazar	verbs_common	4b9174c6a0b7
+To kiss	Besar	verbs_common	4c1e1d5f6ecd
+To rent	Alquilar	verbs_common	c95ee5ae0d66
+To book	Reservar	verbs_common	e3c95cb82aef
+To celebrate	Celebrar	verbs_common	4033859fc4d4
+To gift	Regalar	verbs_common	7e6337590b5b
+To attempt	Intentar	verbs_common	7a69971b7337
+To achieve	Conseguir	verbs_common	c6db0483a066
+To rain	Llover	verbs_common	68f172a23143
+To snow	Nevar	verbs_common	b86645194610
+To have breakfast	Desayunar	verbs_common	e346d0ea7713
+To have dinner	Cenar	verbs_common	df269ca8c7a4
+To shower	Ducharse	verbs_common	c16439243116
+To shave	Afeitarse	verbs_common	c258f957d7fd
+To comb one's hair	Peinarse	verbs_common	e786448963c7
+To brush one's teeth	Lavarse los dientes	verbs_common	a6d97c6370fe
+To put on	Ponerse	verbs_common	bf4839c39390
+To take off	Quitarse	verbs_common	91678e9bd59b

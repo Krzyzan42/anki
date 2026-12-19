@@ -264,23 +264,16 @@ def print_all_sentences_and_words(cards :list[Card], translations :list[Translat
     for card in cards:
         print(card.text)
         for id in card.ids:
-            if not id in ids_to_translations:   
+            if not id in ids_to_translations:
                 continue
             t = ids_to_translations[id]
             print(f'    {t.english} - {t.spanish}    {t.translation_id}')
 
 if __name__ == '__main__':
     pass
-    cards = load_cards('cards.tsv')
-    for card in cards:
-        print(f'generating audio: {card.audio}')
-        card.generate_audio('audio_max/')
-
-
-
-
-    
-
-
-
-
+    cards = load_cards_from_generated('cards_new.generated')
+    save_cards('cards_new.tsv', cards)
+    # cards = load_cards('cards.tsv')
+    # for card in cards:
+    #     print(f'generating audio: {card.audio}')
+    #     card.generate_audio('audio_max/')
